@@ -1,0 +1,18 @@
+{
+  "name": "escena-3d-threejs",
+  "version": "1.0.0",
+  "description": "Escena 3D interactiva con Three.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.157.0",
+    "gsap": "^3.12.2"
+  },
+  "devDependencies": {
+    "vite": "^4.4.9"
+  }
+}
